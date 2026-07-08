@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3701-compute-alternating-sum](https://github.com/Suyash990/LeetCode/tree/master/3701-compute-alternating-sum) |
@@ -44,9 +45,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 ## Sorting
 |  |
 | ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
+## Counting Sort
+|  |
+| ------- |
+| [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 <!---LeetCode Topics End-->
