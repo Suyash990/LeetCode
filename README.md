@@ -26,11 +26,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3701-compute-alternating-sum](https://github.com/Suyash990/LeetCode/tree/master/3701-compute-alternating-sum) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Suyash990/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 | [3895-count-digit-appearances](https://github.com/Suyash990/LeetCode/tree/master/3895-count-digit-appearances) |
 ## Counting
 |  |
 | ------- |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Suyash990/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,4 +67,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0771-jewels-and-stones](https://github.com/Suyash990/LeetCode/tree/master/0771-jewels-and-stones) |
+| [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Suyash990/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
 <!---LeetCode Topics End-->
