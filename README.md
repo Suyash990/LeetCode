@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0203-remove-linked-list-elements](https://github.com/Suyash990/LeetCode/tree/master/0203-remove-linked-list-elements) |
 | [0394-decode-string](https://github.com/Suyash990/LeetCode/tree/master/0394-decode-string) |
 ## Array
 |  |
@@ -90,4 +91,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0142-linked-list-cycle-ii](https://github.com/Suyash990/LeetCode/tree/master/0142-linked-list-cycle-ii) |
+| [0203-remove-linked-list-elements](https://github.com/Suyash990/LeetCode/tree/master/0203-remove-linked-list-elements) |
 <!---LeetCode Topics End-->
