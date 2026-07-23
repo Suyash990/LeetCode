@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Suyash990/LeetCode/tree/master/0344-reverse-string) |
 | [0394-decode-string](https://github.com/Suyash990/LeetCode/tree/master/0394-decode-string) |
 | [0771-jewels-and-stones](https://github.com/Suyash990/LeetCode/tree/master/0771-jewels-and-stones) |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Suyash990/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 ## Stack
 |  |
@@ -60,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Suyash990/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Suyash990/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
