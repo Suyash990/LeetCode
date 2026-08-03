@@ -59,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Suyash990/LeetCode/tree/master/0227-basic-calculator-ii) |
 | [0877-stone-game](https://github.com/Suyash990/LeetCode/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Suyash990/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Suyash990/LeetCode/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2396-strictly-palindromic-number](https://github.com/Suyash990/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Suyash990/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3754-concatenate-non-zero-digits-and-multiply-by-sum-i](https://github.com/Suyash990/LeetCode/tree/master/3754-concatenate-non-zero-digits-and-multiply-by-sum-i) |
