@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3701-compute-alternating-sum](https://github.com/Suyash990/LeetCode/tree/master/3701-compute-alternating-sum) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Suyash990/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3731-find-missing-elements](https://github.com/Suyash990/LeetCode/tree/master/3731-find-missing-elements) |
 | [3895-count-digit-appearances](https://github.com/Suyash990/LeetCode/tree/master/3895-count-digit-appearances) |
 ## Counting
 |  |
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1877-minimize-maximum-pair-sum-in-array](https://github.com/Suyash990/LeetCode/tree/master/1877-minimize-maximum-pair-sum-in-array) |
 | [2037-minimum-number-of-moves-to-seat-everyone](https://github.com/Suyash990/LeetCode/tree/master/2037-minimum-number-of-moves-to-seat-everyone) |
 | [2294-partition-array-such-that-maximum-difference-is-k](https://github.com/Suyash990/LeetCode/tree/master/2294-partition-array-such-that-maximum-difference-is-k) |
+| [3731-find-missing-elements](https://github.com/Suyash990/LeetCode/tree/master/3731-find-missing-elements) |
 ## Counting Sort
 |  |
 | ------- |
@@ -87,6 +89,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Suyash990/LeetCode/tree/master/0142-linked-list-cycle-ii) |
 | [0771-jewels-and-stones](https://github.com/Suyash990/LeetCode/tree/master/0771-jewels-and-stones) |
 | [3712-sum-of-elements-with-frequency-divisible-by-k](https://github.com/Suyash990/LeetCode/tree/master/3712-sum-of-elements-with-frequency-divisible-by-k) |
+| [3731-find-missing-elements](https://github.com/Suyash990/LeetCode/tree/master/3731-find-missing-elements) |
 ## Bit Manipulation
 |  |
 | ------- |
