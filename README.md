@@ -128,18 +128,22 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
+| [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
+| [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
+| [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
 ## Binary Tree
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
+| [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
 ## Backtracking
 |  |
 | ------- |
