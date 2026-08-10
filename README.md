@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0227-basic-calculator-ii](https://github.com/Suyash990/LeetCode/tree/master/0227-basic-calculator-ii) |
 | [0877-stone-game](https://github.com/Suyash990/LeetCode/tree/master/0877-stone-game) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Suyash990/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [1641-count-sorted-vowel-strings](https://github.com/Suyash990/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 | [1780-check-if-number-is-a-sum-of-powers-of-three](https://github.com/Suyash990/LeetCode/tree/master/1780-check-if-number-is-a-sum-of-powers-of-three) |
 | [2396-strictly-palindromic-number](https://github.com/Suyash990/LeetCode/tree/master/2396-strictly-palindromic-number) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Suyash990/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -120,6 +121,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/Suyash990/LeetCode/tree/master/0877-stone-game) |
+| [1641-count-sorted-vowel-strings](https://github.com/Suyash990/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 ## Game Theory
 |  |
 | ------- |
@@ -148,4 +150,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Suyash990/LeetCode/tree/master/2375-construct-smallest-number-from-di-string) |
+## Combinatorics
+|  |
+| ------- |
+| [1641-count-sorted-vowel-strings](https://github.com/Suyash990/LeetCode/tree/master/1641-count-sorted-vowel-strings) |
 <!---LeetCode Topics End-->
