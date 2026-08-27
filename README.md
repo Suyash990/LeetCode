@@ -161,11 +161,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
 | [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Suyash990/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
 | [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Suyash990/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -176,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0112-path-sum](https://github.com/Suyash990/LeetCode/tree/master/0112-path-sum) |
 | [1302-deepest-leaves-sum](https://github.com/Suyash990/LeetCode/tree/master/1302-deepest-leaves-sum) |
+| [2265-count-nodes-equal-to-average-of-subtree](https://github.com/Suyash990/LeetCode/tree/master/2265-count-nodes-equal-to-average-of-subtree) |
 ## Backtracking
 |  |
 | ------- |
