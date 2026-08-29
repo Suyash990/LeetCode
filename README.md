@@ -128,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Suyash990/LeetCode/tree/master/0067-add-binary) |
+| [0201-bitwise-and-of-numbers-range](https://github.com/Suyash990/LeetCode/tree/master/0201-bitwise-and-of-numbers-range) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Suyash990/LeetCode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/Suyash990/LeetCode/tree/master/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 ## Number Theory
