@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Suyash990/LeetCode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suyash990/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1689-partitioning-into-minimum-number-of-deci-binary-numbers](https://github.com/Suyash990/LeetCode/tree/master/1689-partitioning-into-minimum-number-of-deci-binary-numbers) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/Suyash990/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2375-construct-smallest-number-from-di-string](https://github.com/Suyash990/LeetCode/tree/master/2375-construct-smallest-number-from-di-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/Suyash990/LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2785-sort-vowels-in-a-string](https://github.com/Suyash990/LeetCode/tree/master/2785-sort-vowels-in-a-string) |
@@ -165,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1347-minimum-number-of-steps-to-make-two-strings-anagram](https://github.com/Suyash990/LeetCode/tree/master/1347-minimum-number-of-steps-to-make-two-strings-anagram) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/Suyash990/LeetCode/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1695-maximum-erasure-value](https://github.com/Suyash990/LeetCode/tree/master/1695-maximum-erasure-value) |
+| [1935-maximum-number-of-words-you-can-type](https://github.com/Suyash990/LeetCode/tree/master/1935-maximum-number-of-words-you-can-type) |
 | [2006-count-number-of-pairs-with-absolute-difference-k](https://github.com/Suyash990/LeetCode/tree/master/2006-count-number-of-pairs-with-absolute-difference-k) |
 | [2395-find-subarrays-with-equal-sum](https://github.com/Suyash990/LeetCode/tree/master/2395-find-subarrays-with-equal-sum) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/Suyash990/LeetCode/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
